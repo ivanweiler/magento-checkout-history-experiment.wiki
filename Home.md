@@ -31,6 +31,7 @@ Works only in newer browsers.
 * Possible to differentiate C#dummy state
 
 http://caniuse.com/#feat=history 
+
 https://github.com/Modernizr/Modernizr/blob/master/feature-detects/history.js#L31
 
 It seems History Api exists in some browsers but not functioning properly. Check Modernizr issues.
