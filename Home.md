@@ -4,12 +4,10 @@ We want only back button to work. Forward opens too many edge cases and it's rea
 # Idea
 To control back button, we need to have 2 history states we control.
 
-Normal flow: 
-
+Normal flow:  
 X -> C -> Y
 
-Controlled flow: 
-
+Controlled flow:  
 X -> C -> C#dummy -> Y
 
 (X, Y - any random Magento page, C - checkout page, C#dummy - checkout page + our hash)
@@ -32,7 +30,7 @@ Works only in newer browsers.
 * pushState makes new history entry in all browsers
 * Possible to differentiate C#dummy state
 
-http://caniuse.com/#feat=history
+http://caniuse.com/#feat=history 
 https://github.com/Modernizr/Modernizr/blob/master/feature-detects/history.js#L31
 
 It seems History Api exists in some browsers but not functioning properly. Check Modernizr issues.
