@@ -37,7 +37,7 @@ https://github.com/Modernizr/Modernizr/blob/master/feature-detects/history.js#L3
 It seems History Api exists in some browsers but not functioning properly. Check Modernizr issues.
 
 # Test cases
-Open any Magento page. Navigate to checkout, go to second checkout step. Press Back button once, back button one more time.
-Enter C#dummy directly into new tab, see what happens.
+Open any Magento page. Navigate to checkout, go to second checkout step. Press Back button once, you should end up on previous step. Back button one more time, alert should pop, you should end up on previous page on Yes.  
+Enter C#dummy directly into new tab, go to second checkout step. Press Back button to see what happend.
 
 
