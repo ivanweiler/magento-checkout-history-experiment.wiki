@@ -27,7 +27,10 @@ Known issues:
 * Global - We can't differentiate if we opened C#dummy directly in browser or not ??
 
 ## History Api 
-Works only in newer browsers. pushState makes new history entry in all browsers. Possible to differentiate C#dummy state.
+Works only in newer browsers. 
+
+* pushState makes new history entry in all browsers
+* Possible to differentiate C#dummy state
 
 http://caniuse.com/#feat=history
 https://github.com/Modernizr/Modernizr/blob/master/feature-detects/history.js#L31
