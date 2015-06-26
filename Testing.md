@@ -1,11 +1,14 @@
-IE >=10
-Working in IE 11, tested by Weiler
+## IE >=10
+IE 11 working.
 
-Edge
+## Chrome
+Working.
 
-Mac Safari
+## Mac Safari
 
-Android Chrome
+## Android Chrome
+
+## IOS
 
 
 
