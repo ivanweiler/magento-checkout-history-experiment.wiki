@@ -1,14 +1,12 @@
-## IE >=10
-IE 11 working.
+Working:
+* IE 11, Win7
+* Chrome 43, Win7
+* FF 38, Win7, Linux
+* IOS7 Safari
 
-## Chrome
-Working.
-
-## Mac Safari
-
-## Android Chrome
-
-## IOS
+Todo:
+* Safari, Mac
+* Chrome, Android
 
 
 
